@@ -1,0 +1,10 @@
+{
+  "app": "bunnytube",
+  "apkAvailable": true,
+  "version": "1.0.15",
+  "build": 15,
+  "size": 11401423,
+  "sha256": "6f01a99de78aacbf9850694477b4cb094a05cf9d22c284c0b0753f4c69998d45",
+  "downloadUrl": "https://github.com/benjaminaugust/bunny-releases/releases/download/bunnytube-v1.0.15/bunnytube-1.0.15.apk?sha256=6f01a99de78aacbf9850694477b4cb094a05cf9d22c284c0b0753f4c69998d45",
+  "publishedAt": "2026-12-15T23:40:48.029Z"
+}
