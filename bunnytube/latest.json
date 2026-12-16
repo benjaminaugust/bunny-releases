@@ -1,10 +1,10 @@
 {
   "app": "bunnytube",
   "apkAvailable": true,
-  "version": "1.0.18",
-  "build": 18,
-  "size": 11405167,
-  "sha256": "ac3bba33aa0bf5619a8b699adfb0badda7ca03140d3db02acf7b9c0099e92ad4",
-  "downloadUrl": "https://github.com/benjaminaugust/bunny-releases/releases/download/bunnytube-v1.0.18/bunnytube-1.0.18.apk?sha256=ac3bba33aa0bf5619a8b699adfb0badda7ca03140d3db02acf7b9c0099e92ad4",
-  "publishedAt": "2026-12-16T00:11:38.469Z"
+  "version": "1.0.19",
+  "build": 19,
+  "size": 11405715,
+  "sha256": "5589b96b36f569fe05e70c2b60f1d8a61c00686e9c6adb61103d75cfb9fc3c21",
+  "downloadUrl": "https://github.com/benjaminaugust/bunny-releases/releases/download/bunnytube-v1.0.19/bunnytube-1.0.19.apk?sha256=5589b96b36f569fe05e70c2b60f1d8a61c00686e9c6adb61103d75cfb9fc3c21",
+  "publishedAt": "2026-12-16T01:53:04.928Z"
 }
